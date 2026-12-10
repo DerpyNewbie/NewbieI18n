@@ -10,7 +10,8 @@
     "url": "https://github.com/derpynewbie"
   },
   "vpmDependencies": {
-    "com.vrchat.worlds": ">=3.10.0"
+    "com.vrchat.worlds": ">=3.10.0",
+    "dev.derpynewbie.common": ">=0.5.3"
   },
   "hideInEditor": false
 }
