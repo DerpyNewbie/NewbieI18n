@@ -1,3 +1,4 @@
+![Newbie I18n](./Booth/newbiei18n-socialcard.png)
 # Newbie I18n
 
 Simple U# Internationalization (i18n) library for VRChat.
